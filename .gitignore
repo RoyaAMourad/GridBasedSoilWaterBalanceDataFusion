@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+2_downscaling/output/dfPosteriors.xlsx
+2_downscaling/output/lowrank_factors.npz
+2_downscaling/output/*.png
+1_total_water_balance/code/bin/
+1_total_water_balance/code/obj/
